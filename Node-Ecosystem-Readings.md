@@ -1,0 +1,4 @@
+#TDD mantra 'red, green, refactor'.
+The first thing you do is you think about what you are trying to accomplish. And then you write a test. You often get a passing test (green) at first, so you keep writing until you get a failing test. Once you get a failing test, you write the simplest code to pass that test. 
+
+Once you pass the test, you refactor. So for instance, you may pass the test by returning exactly what you intend on getting out of the function you are writing. If that is the case, you go back to refactor your code, you'll want to actually write out the functionality to keep your test passing.
