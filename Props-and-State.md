@@ -24,6 +24,5 @@ React events are named using camelCase, rather than lowercase.
 * State updates are merged
 
 Data flows down
-State flows up
 
 
