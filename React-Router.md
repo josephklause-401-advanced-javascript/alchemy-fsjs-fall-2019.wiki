@@ -21,11 +21,11 @@ When the route’s path matches, a match object is created:
 * params: an object containing values from the pathname
 
 ### Switch
-<Switch> will iterate over its children elements (the routes) and only render the first one that matches the current pathname.
+* <Switch> will iterate over its children elements (the routes) and only render the first one that matches the current pathname.
 
 ### Nested Routes
-Nested Routes are routes that are only rendered within a child component of a component that has been rendered by a route
+* Nested Routes are routes that are only rendered within a child component of a component that has been rendered by a route
 
 ### Link
-<Link>, the URL will be updated and the rendered content will change without reloading the page
-<Link>s use the to prop to describe the location that they should navigate to
+* <Link>, the URL will be updated and the rendered content will change without reloading the page
+* <Link>s use the to prop to describe the location that they should navigate to
