@@ -8,8 +8,8 @@
 * The selector will be called with the entire Redux store state as its only argument. 
 * The selector will be run whenever the function component renders.
 
-1. useDispatch()
+2. useDispatch()
 * This hook returns a reference to the dispatch function from the Redux store. You may use it to dispatch actions as needed
 
-1. useStore()
+3. useStore()
 * This hook returns a reference to the same Redux store that was passed in to the <Provider> component.
